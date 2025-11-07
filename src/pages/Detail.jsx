@@ -20,7 +20,7 @@ function Detail() {
                 category: product.category,
                 date: new Date().toISOString(),
             });
-            alert("Compra registrada correctamente ✅");
+            alert("Compra registrada correctamente");
             navigate("/sales");
         } catch (error) {
             console.error("Error al guardar la compra:", error);
